@@ -1,6 +1,6 @@
 # XRP Price Prediction & AI Crypto Trader
 
-This project documents a 3-month journey of building a machine-learning pipeline to predict XRP/USDT price movements using 1-hour candle data.
+This project documents a journey of building a machine-learning pipeline to predict XRP/USDT price movements using historical candles.
 
 The initial goal was to develop a model that could one day power a real-time AI trading agent — but along the way, it evolved into a deeper exploration of financial data unpredictability, model limitations, and what truly separates signal from noise in crypto markets.
 
